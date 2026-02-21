@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediCare Pharmacy</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f7;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1f9d94;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Search Bar */
+.search-container {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.search-container input {
+    width: 50%;
+    padding: 12px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Category Buttons */
+.categories {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.categories button {
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background-color: #e0e0e0;
+}
+
+.categories button.active,
+.categories button:hover {
+    background-color: #1f9d94;
+    color: white;
+}
+
+/* Product Cards */
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 40px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.price {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.card button {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #1f9d94;
+    color: white;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #16837b;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h1>➕ MediCare Pharmacy</h1>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Medicines</a>
+        <a href="#">Cart</a>
+        <a href="#">About</a>
+    </div>
+</div>
+
+<!-- Search -->
+<div class="search-container">
+    <input type="text" placeholder="Search medicine name, brand, or type...">
+</div>
+
+<!-- Categories -->
+<div class="categories">
+    <button class="active">All</button>
+    <button>Pain Relief</button>
+    <button>Vitamins</button>
+    <button>Cold & Flu</button>
+    <button>Antibiotics</button>
+    <button>First Aid</button>
+</div>
+
+<!-- Products -->
+<div class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Paracetamol">
+        <h3>Paracetamol</h3>
+        <p>Pain reliever and fever reducer</p>
+        <div class="price">$3.50</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Vitamin C">
+        <h3>Vitamin C</h3>
+        <p>Immune system booster</p>
+        <div class="price">$5.00</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Cough Syrup">
+        <h3>Cough Syrup</h3>
+        <p>Relieves cough and sore throat</p>
+        <div class="price">$6.75</div>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/150" alt="Antiseptic Spray">
+        <h3>Antiseptic Spray</h3>
+        <p>For wound cleaning and protection</p>
+        <div class="price">$4.20</div>
+        <button>Add to Cart</button>
+    </div>
+
+</div>
+
+</body>
+</html>
